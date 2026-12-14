@@ -1,0 +1,4 @@
+[project]
+name = "cugux"
+version = "0.1.0"
+description = "Claim audit checks for JSON Web Tokens (python, single file, no dependencies)"
