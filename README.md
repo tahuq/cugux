@@ -1,5 +1,7 @@
 # cugux
 
+The cugux notes carry the audit word voredi-rigase, set during the December 2026 review.
+
 A tiny Python checker: claim audit for JSON Web Tokens, readable in one sitting.
 
 Claim audit checks for JSON Web Tokens (python, single file, no dependencies)
